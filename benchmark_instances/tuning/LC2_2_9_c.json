@@ -1,0 +1,2875 @@
+{
+  "Meta": {
+    "source_file": "LC2_2_9.json",
+    "scoring_strategy": "characteristics",
+    "seed": 446346879,
+    "original_vehicles": 50,
+    "vehicle_ratio": 0.25,
+    "best_known_vehicles": 6,
+    "characteristics_weights": {
+      "distance": 0.418,
+      "demand": 0.105,
+      "time_window": 0.476
+    },
+    "final_vehicles": 2
+  },
+  "Requests": [
+    {
+      "Id": 0,
+      "Pickup": 1,
+      "Delivery": 85,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 2318,
+        "Max": 3457
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2388,
+        "Max": 2778
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 1,
+      "Pickup": 2,
+      "Delivery": 90,
+      "Score": 15,
+      "PickupTimeWindow": {
+        "Min": 523,
+        "Max": 973
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 772,
+        "Max": 2261
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 2,
+      "Pickup": 3,
+      "Delivery": 161,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 892,
+        "Max": 1310
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1924,
+        "Max": 2668
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 3,
+      "Pickup": 4,
+      "Delivery": 23,
+      "Score": 3,
+      "PickupTimeWindow": {
+        "Min": 2118,
+        "Max": 3481
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2862,
+        "Max": 3302
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 4,
+      "Pickup": 5,
+      "Delivery": 83,
+      "Score": 16,
+      "PickupTimeWindow": {
+        "Min": 1476,
+        "Max": 2528
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2794,
+        "Max": 3339
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 5,
+      "Pickup": 9,
+      "Delivery": 146,
+      "Score": 8,
+      "PickupTimeWindow": {
+        "Min": 1216,
+        "Max": 2579
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1607,
+        "Max": 2589
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 6,
+      "Pickup": 12,
+      "Delivery": 81,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 684,
+        "Max": 1894
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1946,
+        "Max": 2595
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 7,
+      "Pickup": 13,
+      "Delivery": 73,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 764,
+        "Max": 1630
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 658,
+        "Max": 2128
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 8,
+      "Pickup": 14,
+      "Delivery": 36,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 2647,
+        "Max": 3464
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 3164,
+        "Max": 3235
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 9,
+      "Pickup": 15,
+      "Delivery": 147,
+      "Score": 5,
+      "PickupTimeWindow": {
+        "Min": 369,
+        "Max": 1625
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1890,
+        "Max": 3102
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 10,
+      "Pickup": 19,
+      "Delivery": 156,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 1532,
+        "Max": 2456
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2487,
+        "Max": 2905
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 11,
+      "Pickup": 20,
+      "Delivery": 194,
+      "Score": 20,
+      "PickupTimeWindow": {
+        "Min": 1393,
+        "Max": 2041
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1737,
+        "Max": 2466
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 40,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 12,
+      "Pickup": 22,
+      "Delivery": 177,
+      "Score": 7,
+      "PickupTimeWindow": {
+        "Min": 985,
+        "Max": 1776
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 355,
+        "Max": 2023
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 13,
+      "Pickup": 24,
+      "Delivery": 170,
+      "Score": 3,
+      "PickupTimeWindow": {
+        "Min": 1465,
+        "Max": 2535
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2165,
+        "Max": 3378
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 14,
+      "Pickup": 25,
+      "Delivery": 145,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 975,
+        "Max": 1875
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 818,
+        "Max": 1836
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 15,
+      "Pickup": 26,
+      "Delivery": 18,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 370,
+        "Max": 1268
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 384,
+        "Max": 1447
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 16,
+      "Pickup": 27,
+      "Delivery": 135,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 908,
+        "Max": 2284
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2402,
+        "Max": 3181
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 17,
+      "Pickup": 28,
+      "Delivery": 196,
+      "Score": 4,
+      "PickupTimeWindow": {
+        "Min": 7,
+        "Max": 558
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 12,
+        "Max": 644
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 40,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 18,
+      "Pickup": 30,
+      "Delivery": 7,
+      "Score": 7,
+      "PickupTimeWindow": {
+        "Min": 587,
+        "Max": 1806
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2335,
+        "Max": 3019
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 19,
+      "Pickup": 33,
+      "Delivery": 120,
+      "Score": 22,
+      "PickupTimeWindow": {
+        "Min": 1027,
+        "Max": 1177
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2254,
+        "Max": 2872
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 40,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 20,
+      "Pickup": 34,
+      "Delivery": 68,
+      "Score": 6,
+      "PickupTimeWindow": {
+        "Min": 2127,
+        "Max": 3460
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2424,
+        "Max": 3482
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 21,
+      "Pickup": 35,
+      "Delivery": 189,
+      "Score": 7,
+      "PickupTimeWindow": {
+        "Min": 289,
+        "Max": 1317
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 313,
+        "Max": 2315
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 22,
+      "Pickup": 37,
+      "Delivery": 124,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 1330,
+        "Max": 2863
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1976,
+        "Max": 2794
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 23,
+      "Pickup": 38,
+      "Delivery": 134,
+      "Score": 7,
+      "PickupTimeWindow": {
+        "Min": 468,
+        "Max": 544
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 561,
+        "Max": 2014
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 24,
+      "Pickup": 39,
+      "Delivery": 8,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 72,
+        "Max": 554
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 527,
+        "Max": 1445
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 25,
+      "Pickup": 40,
+      "Delivery": 119,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 33,
+        "Max": 411
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 201,
+        "Max": 623
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 26,
+      "Pickup": 41,
+      "Delivery": 155,
+      "Score": 7,
+      "PickupTimeWindow": {
+        "Min": 29,
+        "Max": 1319
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1371,
+        "Max": 1854
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 27,
+      "Pickup": 42,
+      "Delivery": 110,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 55,
+        "Max": 1080
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 139,
+        "Max": 376
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 28,
+      "Pickup": 43,
+      "Delivery": 154,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 1197,
+        "Max": 2126
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2090,
+        "Max": 3451
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 29,
+      "Pickup": 45,
+      "Delivery": 103,
+      "Score": 17,
+      "PickupTimeWindow": {
+        "Min": 621,
+        "Max": 1201
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1617,
+        "Max": 2170
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 30,
+      "Pickup": 47,
+      "Delivery": 175,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 1064,
+        "Max": 1764
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1241,
+        "Max": 1795
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 31,
+      "Pickup": 48,
+      "Delivery": 158,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 777,
+        "Max": 1695
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1903,
+        "Max": 2865
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 32,
+      "Pickup": 53,
+      "Delivery": 121,
+      "Score": 18,
+      "PickupTimeWindow": {
+        "Min": 1533,
+        "Max": 1849
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1964,
+        "Max": 2618
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 33,
+      "Pickup": 56,
+      "Delivery": 88,
+      "Score": 19,
+      "PickupTimeWindow": {
+        "Min": 1216,
+        "Max": 2380
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2152,
+        "Max": 3222
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 34,
+      "Pickup": 58,
+      "Delivery": 66,
+      "Score": 2,
+      "PickupTimeWindow": {
+        "Min": 2524,
+        "Max": 3390
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2269,
+        "Max": 3498
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 35,
+      "Pickup": 59,
+      "Delivery": 50,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 196,
+        "Max": 679
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 851,
+        "Max": 2317
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 36,
+      "Pickup": 60,
+      "Delivery": 17,
+      "Score": 9,
+      "PickupTimeWindow": {
+        "Min": 756,
+        "Max": 1450
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2263,
+        "Max": 2898
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 37,
+      "Pickup": 63,
+      "Delivery": 46,
+      "Score": 6,
+      "PickupTimeWindow": {
+        "Min": 10,
+        "Max": 804
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 457,
+        "Max": 1307
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 38,
+      "Pickup": 64,
+      "Delivery": 164,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 57,
+        "Max": 1026
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 265,
+        "Max": 616
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 39,
+      "Pickup": 67,
+      "Delivery": 10,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 41,
+        "Max": 285
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 63,
+        "Max": 1177
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 40,
+      "Pickup": 70,
+      "Delivery": 16,
+      "Score": 6,
+      "PickupTimeWindow": {
+        "Min": 155,
+        "Max": 1220
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1232,
+        "Max": 1733
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 41,
+      "Pickup": 71,
+      "Delivery": 193,
+      "Score": 16,
+      "PickupTimeWindow": {
+        "Min": 1273,
+        "Max": 2364
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1259,
+        "Max": 1986
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 42,
+      "Pickup": 72,
+      "Delivery": 179,
+      "Score": 6,
+      "PickupTimeWindow": {
+        "Min": 1172,
+        "Max": 2185
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1347,
+        "Max": 2256
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 43,
+      "Pickup": 75,
+      "Delivery": 168,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 1955,
+        "Max": 3198
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2190,
+        "Max": 3169
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 44,
+      "Pickup": 76,
+      "Delivery": 163,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 256,
+        "Max": 1521
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2302,
+        "Max": 2644
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 45,
+      "Pickup": 77,
+      "Delivery": 139,
+      "Score": 16,
+      "PickupTimeWindow": {
+        "Min": 714,
+        "Max": 1296
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1331,
+        "Max": 2250
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 46,
+      "Pickup": 78,
+      "Delivery": 98,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 744,
+        "Max": 1421
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 212,
+        "Max": 1375
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 47,
+      "Pickup": 84,
+      "Delivery": 52,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 1076,
+        "Max": 1926
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2783,
+        "Max": 3500
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 48,
+      "Pickup": 86,
+      "Delivery": 32,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 69,
+        "Max": 1411
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 928,
+        "Max": 2043
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 49,
+      "Pickup": 87,
+      "Delivery": 51,
+      "Score": 9,
+      "PickupTimeWindow": {
+        "Min": 2135,
+        "Max": 2620
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2529,
+        "Max": 3410
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 50,
+      "Pickup": 89,
+      "Delivery": 49,
+      "Score": 8,
+      "PickupTimeWindow": {
+        "Min": 1318,
+        "Max": 2100
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1903,
+        "Max": 2497
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 51,
+      "Pickup": 92,
+      "Delivery": 165,
+      "Score": 2,
+      "PickupTimeWindow": {
+        "Min": 1655,
+        "Max": 2551
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2454,
+        "Max": 3271
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 52,
+      "Pickup": 93,
+      "Delivery": 74,
+      "Score": 18,
+      "PickupTimeWindow": {
+        "Min": 518,
+        "Max": 736
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1715,
+        "Max": 2443
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 53,
+      "Pickup": 96,
+      "Delivery": 129,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 1219,
+        "Max": 2173
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2258,
+        "Max": 3467
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 54,
+      "Pickup": 97,
+      "Delivery": 31,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 1801,
+        "Max": 2125
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1358,
+        "Max": 2778
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 55,
+      "Pickup": 99,
+      "Delivery": 61,
+      "Score": 3,
+      "PickupTimeWindow": {
+        "Min": 21,
+        "Max": 1288
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 868,
+        "Max": 2299
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 56,
+      "Pickup": 101,
+      "Delivery": 106,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 2031,
+        "Max": 2919
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1981,
+        "Max": 3449
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 57,
+      "Pickup": 102,
+      "Delivery": 21,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 304,
+        "Max": 1096
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2458,
+        "Max": 3292
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 58,
+      "Pickup": 104,
+      "Delivery": 122,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 57,
+        "Max": 825
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1296,
+        "Max": 2502
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 59,
+      "Pickup": 107,
+      "Delivery": 197,
+      "Score": 8,
+      "PickupTimeWindow": {
+        "Min": 21,
+        "Max": 1437
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2185,
+        "Max": 3159
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 60,
+      "Pickup": 108,
+      "Delivery": 62,
+      "Score": 9,
+      "PickupTimeWindow": {
+        "Min": 813,
+        "Max": 1772
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1470,
+        "Max": 2115
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 61,
+      "Pickup": 112,
+      "Delivery": 202,
+      "Score": 35,
+      "PickupTimeWindow": {
+        "Min": 2405,
+        "Max": 2537
+      },
+      "PickupServiceExpectation": 0,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2405,
+        "Max": 2537
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 62,
+      "Pickup": 113,
+      "Delivery": 55,
+      "Score": 15,
+      "PickupTimeWindow": {
+        "Min": 746,
+        "Max": 1476
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2075,
+        "Max": 2894
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 63,
+      "Pickup": 117,
+      "Delivery": 82,
+      "Score": 2,
+      "PickupTimeWindow": {
+        "Min": 1962,
+        "Max": 2818
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2127,
+        "Max": 2838
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 64,
+      "Pickup": 128,
+      "Delivery": 159,
+      "Score": 16,
+      "PickupTimeWindow": {
+        "Min": 819,
+        "Max": 1450
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2546,
+        "Max": 3391
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 65,
+      "Pickup": 130,
+      "Delivery": 149,
+      "Score": 17,
+      "PickupTimeWindow": {
+        "Min": 2052,
+        "Max": 2694
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2352,
+        "Max": 3388
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 66,
+      "Pickup": 131,
+      "Delivery": 185,
+      "Score": 19,
+      "PickupTimeWindow": {
+        "Min": 660,
+        "Max": 1757
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1759,
+        "Max": 2037
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 67,
+      "Pickup": 132,
+      "Delivery": 118,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 45,
+        "Max": 1322
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 271,
+        "Max": 1170
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 68,
+      "Pickup": 133,
+      "Delivery": 160,
+      "Score": 6,
+      "PickupTimeWindow": {
+        "Min": 1015,
+        "Max": 1760
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2119,
+        "Max": 2464
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 69,
+      "Pickup": 136,
+      "Delivery": 116,
+      "Score": 4,
+      "PickupTimeWindow": {
+        "Min": 7,
+        "Max": 923
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 576,
+        "Max": 1226
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 70,
+      "Pickup": 137,
+      "Delivery": 115,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 55,
+        "Max": 1152
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 507,
+        "Max": 764
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 71,
+      "Pickup": 138,
+      "Delivery": 126,
+      "Score": 16,
+      "PickupTimeWindow": {
+        "Min": 573,
+        "Max": 1118
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 740,
+        "Max": 1340
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 72,
+      "Pickup": 140,
+      "Delivery": 57,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 520,
+        "Max": 936
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 436,
+        "Max": 1590
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 73,
+      "Pickup": 141,
+      "Delivery": 100,
+      "Score": 22,
+      "PickupTimeWindow": {
+        "Min": 1983,
+        "Max": 1992
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1931,
+        "Max": 2417
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 74,
+      "Pickup": 142,
+      "Delivery": 44,
+      "Score": 9,
+      "PickupTimeWindow": {
+        "Min": 18,
+        "Max": 1587
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2237,
+        "Max": 3299
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 75,
+      "Pickup": 143,
+      "Delivery": 80,
+      "Score": 15,
+      "PickupTimeWindow": {
+        "Min": 488,
+        "Max": 1398
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1749,
+        "Max": 2833
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 76,
+      "Pickup": 144,
+      "Delivery": 6,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 49,
+        "Max": 851
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 111,
+        "Max": 595
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 77,
+      "Pickup": 148,
+      "Delivery": 127,
+      "Score": 15,
+      "PickupTimeWindow": {
+        "Min": 60,
+        "Max": 1526
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1528,
+        "Max": 2292
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 78,
+      "Pickup": 150,
+      "Delivery": 69,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 1136,
+        "Max": 1999
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1303,
+        "Max": 2419
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 79,
+      "Pickup": 151,
+      "Delivery": 201,
+      "Score": 12,
+      "PickupTimeWindow": {
+        "Min": 1433,
+        "Max": 2093
+      },
+      "PickupServiceExpectation": 0,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1433,
+        "Max": 2093
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 80,
+      "Pickup": 152,
+      "Delivery": 95,
+      "Score": 15,
+      "PickupTimeWindow": {
+        "Min": 2732,
+        "Max": 3194
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2828,
+        "Max": 3303
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 81,
+      "Pickup": 153,
+      "Delivery": 125,
+      "Score": 18,
+      "PickupTimeWindow": {
+        "Min": 64,
+        "Max": 1185
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2190,
+        "Max": 3149
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 50,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 82,
+      "Pickup": 162,
+      "Delivery": 187,
+      "Score": 5,
+      "PickupTimeWindow": {
+        "Min": 45,
+        "Max": 1517
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 468,
+        "Max": 1525
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 83,
+      "Pickup": 166,
+      "Delivery": 191,
+      "Score": 8,
+      "PickupTimeWindow": {
+        "Min": 46,
+        "Max": 1184
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 715,
+        "Max": 2236
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 84,
+      "Pickup": 167,
+      "Delivery": 181,
+      "Score": 9,
+      "PickupTimeWindow": {
+        "Min": 30,
+        "Max": 1128
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1681,
+        "Max": 2666
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 85,
+      "Pickup": 169,
+      "Delivery": 114,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 1072,
+        "Max": 1544
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2746,
+        "Max": 3469
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 86,
+      "Pickup": 171,
+      "Delivery": 105,
+      "Score": 1,
+      "PickupTimeWindow": {
+        "Min": 9,
+        "Max": 660
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2985,
+        "Max": 3500
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 87,
+      "Pickup": 173,
+      "Delivery": 94,
+      "Score": 7,
+      "PickupTimeWindow": {
+        "Min": 162,
+        "Max": 650
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 204,
+        "Max": 799
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 88,
+      "Pickup": 174,
+      "Delivery": 176,
+      "Score": 9,
+      "PickupTimeWindow": {
+        "Min": 57,
+        "Max": 1392
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2946,
+        "Max": 3467
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 89,
+      "Pickup": 178,
+      "Delivery": 172,
+      "Score": 11,
+      "PickupTimeWindow": {
+        "Min": 11,
+        "Max": 480
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1949,
+        "Max": 2587
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 90,
+      "Pickup": 180,
+      "Delivery": 111,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 1109,
+        "Max": 2889
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2793,
+        "Max": 3188
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 91,
+      "Pickup": 182,
+      "Delivery": 109,
+      "Score": 17,
+      "PickupTimeWindow": {
+        "Min": 466,
+        "Max": 1171
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2705,
+        "Max": 2834
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 92,
+      "Pickup": 184,
+      "Delivery": 29,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 50,
+        "Max": 1293
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 126,
+        "Max": 1175
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 93,
+      "Pickup": 186,
+      "Delivery": 54,
+      "Score": 9,
+      "PickupTimeWindow": {
+        "Min": 1939,
+        "Max": 2442
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1730,
+        "Max": 3079
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 94,
+      "Pickup": 188,
+      "Delivery": 65,
+      "Score": 10,
+      "PickupTimeWindow": {
+        "Min": 12,
+        "Max": 400
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 217,
+        "Max": 1191
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 40,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 95,
+      "Pickup": 190,
+      "Delivery": 91,
+      "Score": 13,
+      "PickupTimeWindow": {
+        "Min": 1838,
+        "Max": 2556
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 1921,
+        "Max": 3217
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 96,
+      "Pickup": 192,
+      "Delivery": 157,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 1197,
+        "Max": 1607
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2623,
+        "Max": 3457
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 97,
+      "Pickup": 195,
+      "Delivery": 11,
+      "Score": 6,
+      "PickupTimeWindow": {
+        "Min": 2209,
+        "Max": 2995
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2000,
+        "Max": 3484
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 98,
+      "Pickup": 198,
+      "Delivery": 123,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 60,
+        "Max": 1025
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2037,
+        "Max": 2359
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 99,
+      "Pickup": 199,
+      "Delivery": 79,
+      "Score": 14,
+      "PickupTimeWindow": {
+        "Min": 945,
+        "Max": 1473
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 2661,
+        "Max": 2919
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 100,
+      "Pickup": 200,
+      "Delivery": 183,
+      "Score": 6,
+      "PickupTimeWindow": {
+        "Min": 21,
+        "Max": 1007
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 184,
+        "Max": 1039
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    }
+  ],
+  "Vehicles": [
+    {
+      "Id": 0,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 700,
+      "MaxDuration": 3598,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 1,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 700,
+      "MaxDuration": 3598,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    }
+  ],
+  "Coordinates": [
+    [
+      70,
+      70
+    ],
+    [
+      38,
+      105
+    ],
+    [
+      100,
+      5
+    ],
+    [
+      111,
+      78
+    ],
+    [
+      96,
+      62
+    ],
+    [
+      122,
+      11
+    ],
+    [
+      94,
+      18
+    ],
+    [
+      60,
+      89
+    ],
+    [
+      67,
+      123
+    ],
+    [
+      99,
+      53
+    ],
+    [
+      26,
+      24
+    ],
+    [
+      93,
+      61
+    ],
+    [
+      27,
+      32
+    ],
+    [
+      25,
+      31
+    ],
+    [
+      98,
+      36
+    ],
+    [
+      101,
+      68
+    ],
+    [
+      49,
+      48
+    ],
+    [
+      56,
+      95
+    ],
+    [
+      14,
+      107
+    ],
+    [
+      98,
+      46
+    ],
+    [
+      131,
+      4
+    ],
+    [
+      94,
+      89
+    ],
+    [
+      70,
+      113
+    ],
+    [
+      94,
+      59
+    ],
+    [
+      64,
+      59
+    ],
+    [
+      112,
+      3
+    ],
+    [
+      20,
+      108
+    ],
+    [
+      10,
+      118
+    ],
+    [
+      76,
+      65
+    ],
+    [
+      103,
+      12
+    ],
+    [
+      44,
+      62
+    ],
+    [
+      96,
+      138
+    ],
+    [
+      27,
+      44
+    ],
+    [
+      21,
+      28
+    ],
+    [
+      26,
+      91
+    ],
+    [
+      98,
+      75
+    ],
+    [
+      69,
+      48
+    ],
+    [
+      19,
+      116
+    ],
+    [
+      60,
+      111
+    ],
+    [
+      54,
+      102
+    ],
+    [
+      63,
+      103
+    ],
+    [
+      91,
+      91
+    ],
+    [
+      77,
+      15
+    ],
+    [
+      77,
+      117
+    ],
+    [
+      115,
+      41
+    ],
+    [
+      12,
+      33
+    ],
+    [
+      44,
+      82
+    ],
+    [
+      117,
+      55
+    ],
+    [
+      116,
+      10
+    ],
+    [
+      57,
+      77
+    ],
+    [
+      29,
+      36
+    ],
+    [
+      90,
+      91
+    ],
+    [
+      62,
+      73
+    ],
+    [
+      6,
+      121
+    ],
+    [
+      105,
+      49
+    ],
+    [
+      28,
+      115
+    ],
+    [
+      4,
+      137
+    ],
+    [
+      11,
+      100
+    ],
+    [
+      67,
+      84
+    ],
+    [
+      23,
+      22
+    ],
+    [
+      41,
+      64
+    ],
+    [
+      56,
+      56
+    ],
+    [
+      80,
+      40
+    ],
+    [
+      60,
+      66
+    ],
+    [
+      16,
+      90
+    ],
+    [
+      104,
+      82
+    ],
+    [
+      64,
+      78
+    ],
+    [
+      47,
+      36
+    ],
+    [
+      46,
+      80
+    ],
+    [
+      86,
+      124
+    ],
+    [
+      48,
+      72
+    ],
+    [
+      121,
+      9
+    ],
+    [
+      60,
+      52
+    ],
+    [
+      25,
+      46
+    ],
+    [
+      26,
+      15
+    ],
+    [
+      98,
+      116
+    ],
+    [
+      66,
+      131
+    ],
+    [
+      15,
+      30
+    ],
+    [
+      66,
+      117
+    ],
+    [
+      111,
+      70
+    ],
+    [
+      123,
+      19
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      57,
+      87
+    ],
+    [
+      102,
+      33
+    ],
+    [
+      7,
+      113
+    ],
+    [
+      37,
+      115
+    ],
+    [
+      17,
+      25
+    ],
+    [
+      83,
+      105
+    ],
+    [
+      51,
+      115
+    ],
+    [
+      96,
+      55
+    ],
+    [
+      112,
+      2
+    ],
+    [
+      116,
+      23
+    ],
+    [
+      57,
+      70
+    ],
+    [
+      15,
+      23
+    ],
+    [
+      45,
+      68
+    ],
+    [
+      19,
+      41
+    ],
+    [
+      38,
+      16
+    ],
+    [
+      81,
+      135
+    ],
+    [
+      62,
+      128
+    ],
+    [
+      49,
+      70
+    ],
+    [
+      24,
+      19
+    ],
+    [
+      119,
+      20
+    ],
+    [
+      62,
+      125
+    ],
+    [
+      29,
+      10
+    ],
+    [
+      13,
+      80
+    ],
+    [
+      65,
+      73
+    ],
+    [
+      109,
+      25
+    ],
+    [
+      91,
+      71
+    ],
+    [
+      47,
+      57
+    ],
+    [
+      9,
+      42
+    ],
+    [
+      96,
+      23
+    ],
+    [
+      26,
+      102
+    ],
+    [
+      4,
+      15
+    ],
+    [
+      3,
+      98
+    ],
+    [
+      35,
+      88
+    ],
+    [
+      18,
+      107
+    ],
+    [
+      95,
+      68
+    ],
+    [
+      58,
+      85
+    ],
+    [
+      11,
+      23
+    ],
+    [
+      61,
+      107
+    ],
+    [
+      3,
+      17
+    ],
+    [
+      26,
+      104
+    ],
+    [
+      74,
+      56
+    ],
+    [
+      24,
+      105
+    ],
+    [
+      30,
+      106
+    ],
+    [
+      4,
+      33
+    ],
+    [
+      106,
+      0
+    ],
+    [
+      120,
+      10
+    ],
+    [
+      106,
+      5
+    ],
+    [
+      30,
+      58
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      7,
+      92
+    ],
+    [
+      50,
+      29
+    ],
+    [
+      46,
+      52
+    ],
+    [
+      70,
+      110
+    ],
+    [
+      37,
+      111
+    ],
+    [
+      75,
+      64
+    ],
+    [
+      20,
+      93
+    ],
+    [
+      94,
+      1
+    ],
+    [
+      41,
+      12
+    ],
+    [
+      20,
+      109
+    ],
+    [
+      28,
+      14
+    ],
+    [
+      87,
+      63
+    ],
+    [
+      101,
+      4
+    ],
+    [
+      80,
+      22
+    ],
+    [
+      117,
+      10
+    ],
+    [
+      103,
+      33
+    ],
+    [
+      104,
+      51
+    ],
+    [
+      103,
+      19
+    ],
+    [
+      7,
+      52
+    ],
+    [
+      73,
+      119
+    ],
+    [
+      79,
+      128
+    ],
+    [
+      10,
+      50
+    ],
+    [
+      26,
+      23
+    ],
+    [
+      95,
+      103
+    ],
+    [
+      101,
+      59
+    ],
+    [
+      113,
+      67
+    ],
+    [
+      25,
+      94
+    ],
+    [
+      120,
+      20
+    ],
+    [
+      105,
+      26
+    ],
+    [
+      59,
+      77
+    ],
+    [
+      116,
+      34
+    ],
+    [
+      45,
+      71
+    ],
+    [
+      86,
+      109
+    ],
+    [
+      15,
+      96
+    ],
+    [
+      64,
+      88
+    ],
+    [
+      60,
+      115
+    ],
+    [
+      63,
+      100
+    ],
+    [
+      94,
+      104
+    ],
+    [
+      8,
+      102
+    ],
+    [
+      64,
+      89
+    ],
+    [
+      61,
+      66
+    ],
+    [
+      95,
+      121
+    ],
+    [
+      47,
+      63
+    ],
+    [
+      19,
+      96
+    ],
+    [
+      103,
+      55
+    ],
+    [
+      36,
+      94
+    ],
+    [
+      75,
+      103
+    ],
+    [
+      65,
+      80
+    ],
+    [
+      94,
+      56
+    ],
+    [
+      18,
+      123
+    ],
+    [
+      92,
+      123
+    ],
+    [
+      12,
+      31
+    ],
+    [
+      106,
+      81
+    ],
+    [
+      98,
+      28
+    ],
+    [
+      14,
+      133
+    ],
+    [
+      101,
+      32
+    ],
+    [
+      25,
+      66
+    ],
+    [
+      78,
+      61
+    ],
+    [
+      123,
+      64
+    ],
+    [
+      126,
+      20
+    ],
+    [
+      72,
+      117
+    ],
+    [
+      10,
+      105
+    ],
+    [
+      128,
+      0
+    ],
+    [
+      130,
+      16
+    ],
+    [
+      114,
+      63
+    ],
+    [
+      80,
+      63
+    ],
+    [
+      113,
+      36
+    ],
+    [
+      15,
+      94
+    ],
+    [
+      129,
+      77
+    ],
+    [
+      85,
+      85
+    ],
+    [
+      79,
+      128
+    ],
+    [
+      4,
+      15
+    ]
+  ],
+  "Name": "lc2_2_9_c"
+}

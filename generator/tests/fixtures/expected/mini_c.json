@@ -1,0 +1,286 @@
+{
+  "Meta": {
+    "source_file": "mini.json",
+    "scoring_strategy": "characteristics",
+    "seed": 1153876848,
+    "original_vehicles": 50,
+    "vehicle_ratio": 0.25,
+    "characteristics_weights": {
+      "distance": 0.586,
+      "demand": 0.263,
+      "time_window": 0.15
+    },
+    "final_vehicles": 12
+  },
+  "Requests": [
+    {
+      "Id": 0,
+      "Pickup": 1,
+      "Delivery": 7,
+      "Score": 25,
+      "PickupTimeWindow": {
+        "Min": 147,
+        "Max": 219
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 629,
+        "Max": 677
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 30,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 1,
+      "Pickup": 2,
+      "Delivery": 6,
+      "Score": 16,
+      "PickupTimeWindow": {
+        "Min": 616,
+        "Max": 661
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 824,
+        "Max": 890
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 2,
+      "Pickup": 3,
+      "Delivery": 8,
+      "Score": 17,
+      "PickupTimeWindow": {
+        "Min": 128,
+        "Max": 179
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 494,
+        "Max": 550
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 20,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 3,
+      "Pickup": 4,
+      "Delivery": 9,
+      "Score": 1,
+      "PickupTimeWindow": {
+        "Min": 478,
+        "Max": 531
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 659,
+        "Max": 720
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 10,
+      "PalletSpaceVariance": 0
+    },
+    {
+      "Id": 4,
+      "Pickup": 5,
+      "Delivery": 10,
+      "Score": 35,
+      "PickupTimeWindow": {
+        "Min": 351,
+        "Max": 386
+      },
+      "PickupServiceExpectation": 90,
+      "PickupServiceVariance": 0,
+      "DeliveryTimeWindow": {
+        "Min": 433,
+        "Max": 491
+      },
+      "DeliveryServiceExpectation": 90,
+      "DeliveryServiceVariance": 0,
+      "PalletSpaceExpectation": 40,
+      "PalletSpaceVariance": 0
+    }
+  ],
+  "Vehicles": [
+    {
+      "Id": 0,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 1,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 2,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 3,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 4,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 5,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 6,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 7,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 8,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 9,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 10,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    },
+    {
+      "Id": 11,
+      "StartLocation": 0,
+      "EndLocation": 0,
+      "CapacityVolume": 200,
+      "MaxDuration": 1351,
+      "MaxDurationSoft": 9999999999,
+      "EarliestStart": 0,
+      "LatestStart": 9999999999
+    }
+  ],
+  "Coordinates": [
+    [
+      70,
+      70
+    ],
+    [
+      10,
+      137
+    ],
+    [
+      4,
+      28
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      86,
+      37
+    ],
+    [
+      6,
+      135
+    ],
+    [
+      57,
+      59
+    ],
+    [
+      10,
+      134
+    ],
+    [
+      22,
+      22
+    ],
+    [
+      84,
+      39
+    ],
+    [
+      3,
+      135
+    ]
+  ],
+  "Name": "mini_c"
+}

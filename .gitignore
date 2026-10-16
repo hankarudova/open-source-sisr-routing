@@ -1,0 +1,21 @@
+# Ignore build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Ignore unstructured data directory
+data/
+
+# Ignore Visual Studio, VS Code and JetBrains directories
+.vs/
+.vscode/
+.idea/
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore binaries
+*.out
+*.exe
