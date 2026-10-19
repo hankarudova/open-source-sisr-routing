@@ -41,6 +41,7 @@ Induction by String Removals (SISR) algorithm for the following problems:
 * Team orienteering problem (branch __top__)
 * Team orienteering problem with time windows (branch __toptw__)
 * Capacitated team orienteering problem (branch __ctop__)
+* Capacitated team orienteering pickup and delivery problem with time windows (branch __ctopdptw__; not published yet)
 
 The individual branches contain further information, including benchmark data
 compatible with the solver and instructions for building and running the solver.
