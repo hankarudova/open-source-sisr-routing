@@ -20,7 +20,7 @@ _Martin Pajerský , Václav Sobotka, and Hana Rudová. Open-Source Implementatio
   booktitle    = {23rd International Conference on the Integration of Constraint Programming,
                   Artificial Intelligence, and Operations Research (CPAIOR)},
   publisher    = {Springer LNCS 16595},
-  pages        = {359--357},
+  pages        = {359--377},
   doi          = {https://doi.org/10.1007/978-3-032-27242-3_22}
 }
 ```
